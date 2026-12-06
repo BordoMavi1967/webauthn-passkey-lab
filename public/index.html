@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <input id="username" value="alice" />
+    <button id="register">Register passkey</button>
+    <button id="login">Log in</button>
+    <pre id="log"></pre>
+
+    <button id="replay">Replay last login</button>
+
+    <hr />
+    <button id="recover-start">Lost passkey? Send recovery code</button>
+    <input id="code" placeholder="6-digit code" />
+    <button id="recover-verify">Recover account</button>
+    <button id="me">Who am I?</button>
+
+    <script src="https://unpkg.com/@simplewebauthn/browser@13.1.0/dist/bundle/index.umd.min.js"></script>
+    <script src="/app.js"></script>
+
+
+  </body>
+</html>
