@@ -1,3 +1,4 @@
+# webauthn-passkey-lab
 passkey-recovery-lab
 A small local demo of passkey (WebAuthn) login with an e-mail recovery path, built for a university project on passkey security and account recovery. Node.js, Express and SimpleWebAuthn.
 
